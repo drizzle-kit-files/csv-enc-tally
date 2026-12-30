@@ -1,0 +1,1 @@
+Reads target CSV paths from a YAML manifest of battery stat dumps, detects file encodings, and reports summary counts with a -q quiet flag.
